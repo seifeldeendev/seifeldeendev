@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 30" width="1000" height="30" role="img" aria-label="divider">
-<defs>
-<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00ED64" stop-opacity="0"/><stop offset=".2" stop-color="#00ED64"/><stop offset=".5" stop-color="#38BDF8"/><stop offset=".8" stop-color="#C084FC"/><stop offset="1" stop-color="#C084FC" stop-opacity="0"/></linearGradient>
-</defs>
-<path fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round">
-<animate attributeName="d" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" values="M0,15 Q62.5,6 125,15 Q187.5,24 250,15 Q312.5,6 375,15 Q437.5,24 500,15 Q562.5,6 625,15 Q687.5,24 750,15 Q812.5,6 875,15 Q937.5,24 1000,15;M0,15 Q62.5,24 125,15 Q187.5,6 250,15 Q312.5,24 375,15 Q437.5,6 500,15 Q562.5,24 625,15 Q687.5,6 750,15 Q812.5,24 875,15 Q937.5,6 1000,15;M0,15 Q62.5,6 125,15 Q187.5,24 250,15 Q312.5,6 375,15 Q437.5,24 500,15 Q562.5,6 625,15 Q687.5,24 750,15 Q812.5,6 875,15 Q937.5,24 1000,15"/>
-</path>
-<circle r="4" fill="#38BDF8"><animateMotion dur="5s" repeatCount="indefinite" path="M0,15 H1000"/></circle>
-</svg>
